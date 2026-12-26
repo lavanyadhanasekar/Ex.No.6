@@ -1,3 +1,4 @@
+[Java_Persona_Pattern_Enterprise_Report.pdf](https://github.com/user-attachments/files/36859478/Java_Persona_Pattern_Enterprise_Report.pdf)
 # Ex.No.6 AI-Assisted Programming and Debugging
 
 # Date:
@@ -29,4 +30,9 @@ Code quality analysis.
 # Conclusion:
 
 
+
+
+[Java_Persona_Pattern_Enterprise_Report.pdf](https://github.com/user-attachments/files/36859486/Java_Persona_Pattern_Enterprise_Report.pdf)
+
 # Result: The corresponding Prompt is executed successfully.
+
